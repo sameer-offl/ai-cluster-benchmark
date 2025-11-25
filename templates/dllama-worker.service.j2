@@ -3,6 +3,7 @@ Description="Distributed Lllama Worker"
 After=network.target
 
 [Service]
+Environment=GGML_VK_PREFER_HOST_MEMORY=1
 WorkingDirectory={{ working_dir }}/distributed-llama
 ExecStart={{ dllama_worker_start_command }}
 User={{ dllama_user }}

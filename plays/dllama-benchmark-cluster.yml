@@ -55,7 +55,7 @@
     - name: Ensure dllama-worker is running (excepting the root node).
       service:
         name: dllama-worker
-        state: started
+        state: restarted
       become: true
       when: inventory_hostname != dllama_root_node
 
